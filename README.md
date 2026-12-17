@@ -1,8 +1,4 @@
-![Pixel Studio developer room for THEHOLYG0D](./pixel-studio/room.svg)
-
-Pixel Studio window reflects Navi Mumbai weather live; the monitor streams latest commits and shelves hold Kotlin, Shell, JavaScript, HTML.
-
-[GitHub](https://github.com/THEHOLYG0D)
+![THEHOLYG0D developer room](./pixel-studio/room.svg)
 
 <table>
   <tr>
@@ -22,36 +18,28 @@ Pixel Studio window reflects Navi Mumbai weather live; the monitor streams lates
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/THEHOLYG0D/ClaudeAutoOK">
-        <img src="https://raw.githubusercontent.com/THEHOLYG0D/ClaudeAutoOK/main/icons/icon128.png" width="44" height="44" align="left" alt="ClaudeAutoOK icon" />
-        <strong>ClaudeAutoOK</strong>
-      </a><br/>
+      <a href="https://github.com/THEHOLYG0D/ClaudeAutoOK"><img src="https://raw.githubusercontent.com/THEHOLYG0D/ClaudeAutoOK/main/icons/icon128.png" width="28" height="28" alt="ClaudeAutoOK icon" /></a>&nbsp;
+      <a href="https://github.com/THEHOLYG0D/ClaudeAutoOK"><strong>ClaudeAutoOK</strong></a><br/>
       <sub><code>Automation</code> · <code>Extension</code></sub><br/><br/>
       Lightweight automation utility for streamlining repetitive confirmation prompts.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/THEHOLYG0D/Barrier-on-Android">
-        <img src="https://raw.githubusercontent.com/THEHOLYG0D/Barrier-on-Android/main/docs/icon.png" width="44" height="44" align="left" alt="Barrier-on-Android icon" />
-        <strong>Barrier-on-Android</strong>
-      </a><br/>
+      <a href="https://github.com/THEHOLYG0D/Barrier-on-Android"><img src="https://raw.githubusercontent.com/THEHOLYG0D/Barrier-on-Android/main/docs/icon.png" width="28" height="28" alt="Barrier-on-Android icon" /></a>&nbsp;
+      <a href="https://github.com/THEHOLYG0D/Barrier-on-Android"><strong>Barrier-on-Android</strong></a><br/>
       <sub><code>Kotlin</code> · <code>Android</code></sub><br/><br/>
       Barrier / Input Leap client for Android.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/THEHOLYG0D/ApkSweep">
-        <img src="https://raw.githubusercontent.com/THEHOLYG0D/ApkSweep/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png" width="44" height="44" align="left" alt="ApkSweep icon" />
-        <strong>ApkSweep</strong>
-      </a><br/>
+      <a href="https://github.com/THEHOLYG0D/ApkSweep"><img src="https://raw.githubusercontent.com/THEHOLYG0D/ApkSweep/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png" width="28" height="28" alt="ApkSweep icon" /></a>&nbsp;
+      <a href="https://github.com/THEHOLYG0D/ApkSweep"><strong>ApkSweep</strong></a><br/>
       <sub><code>Kotlin</code> · <code>LSPosed</code> · <code>Root</code></sub><br/><br/>
       Zero-background Android APK auto-deleter powered by LSPosed &amp; Root. Cleans leftover <code>.apk</code> files right after install/update with SHA-256 verification.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/THEHOLYG0D/hikestickers">
-        <img src="./pixel-studio/hikestickers-icon.svg" width="44" height="44" align="left" alt="hikestickers icon" />
-        <strong>hikestickers</strong>
-      </a><br/>
+      <a href="https://github.com/THEHOLYG0D/hikestickers"><img src="./pixel-studio/hikestickers-icon.svg" width="28" height="28" alt="hikestickers icon" /></a>&nbsp;
+      <a href="https://github.com/THEHOLYG0D/hikestickers"><strong>hikestickers</strong></a><br/>
       <sub><code>Stickers</code> · <code>Android</code></sub><br/><br/>
       Hike sticker pack collection.
     </td>

@@ -89,6 +89,6 @@
       <animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.6s" repeatCount="indefinite"/>
     </text>
 
-    <text x="822" y="346" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#94a3b8" opacity="0.6">pixel studio</text>
+
   </g>
 </svg>
