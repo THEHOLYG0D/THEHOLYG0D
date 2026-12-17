@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="208" viewBox="0 0 840 208" role="img" aria-label="Tech stack and languages for THEHOLYG0D">
+  <defs>
+    <clipPath id="langBarClip"><rect x="28" y="46" width="784" height="8" rx="4"/></clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="839" height="207" rx="12" fill="#11161f" stroke="#252c38"/>
+  <text x="28" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#3fb950">&gt; TECH STACK</text>
+  <text x="812" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#7d8590">8 LANGUAGES · 8 VERIFIED</text>
+  <rect x="28" y="46" width="784" height="8" rx="4" fill="#1a212c"/>
+  <g clip-path="url(#langBarClip)"><rect x="28" y="46" width="408" height="8" fill="#7F52FF"/><rect x="436" y="46" width="168" height="8" fill="#4EAA25"/><rect x="604" y="46" width="105" height="8" fill="#F7DF1E"/><rect x="709" y="46" width="43" height="8" fill="#E34F26"/><rect x="752" y="46" width="30" height="8" fill="#1572B6"/><rect x="782" y="46" width="22" height="8" fill="#A8B9CC"/><rect x="804" y="46" width="6" height="8" fill="#334155"/><rect x="810" y="46" width="4" height="8" fill="#064F8C"/></g>
+  
+        <g transform="translate(28 62) scale(0.875)"><path d="M2 2h12L8 8l6 6H2V2z" fill="#7F52FF"/><path d="M2 2h6.2L2 8.2V2z" fill="#C711E1"/><path d="M2 8.2L8.2 2H14L2 14V8.2z" fill="#E44857" opacity="0.65"/></g>
+        <text x="48" y="73" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#9da7b3">Kotlin 52.4%</text>
+        <g transform="translate(290 62) scale(0.875)"><rect x="1" y="2" width="14" height="12" rx="2.5" fill="#1e2920" stroke="#4EAA25" stroke-width="1.2"/><path d="M4.2 5.8l2.5 2.2-2.5 2.2M7.8 10.2h3.8" fill="none" stroke="#86efac" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+        <text x="310" y="73" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#9da7b3">Shell 21.5%</text>
+        <g transform="translate(552 62) scale(0.875)"><rect width="16" height="16" rx="3" fill="#F7DF1E"/><path d="M7 7.1v4.9c0 1.4-.8 2.2-2.1 2.2-.8 0-1.4-.3-1.8-.8l1-.9c.3.4.5.6.9.6.5 0 .7-.2.7-.9V7.1H7zm1.9 4.5c.5.4 1.2.7 1.9.7.7 0 1.1-.3 1.1-.7 0-.4-.3-.6-1.2-1-1.2-.4-2-.9-2-2.1 0-1.2 1-2.1 2.5-2.1.8 0 1.5.2 2 .5l-.4 1.2c-.4-.3-1-.5-1.6-.5s-.9.3-.9.6c0 .4.3.6 1.3 1 1.3.4 2 .9 2 2.1 0 1.3-1 2.2-2.6 2.2-.9 0-1.8-.3-2.4-.7l.3-1.2z" fill="#0f172a"/></g>
+        <text x="572" y="73" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#9da7b3">JavaScript 13.5%</text>
+        <g transform="translate(28 86) scale(0.875)"><path d="M2 1.5l1.1 11.7L8 14.7l4.9-1.5L14 1.5H2z" fill="#E34F26"/><path d="M8 2.6v11l3.9-1.2.9-9.8H8z" fill="#EF652A"/><path d="M4.5 4.2h7l-.2 1.6H6.1l.2 1.7h4.8l-.4 4.2L8 12.6l-2.7-.9-.2-2h1.6l.1.9 1.2.4 1.2-.4.2-1.6H4.9l-.4-4.8z" fill="#fff"/></g>
+        <text x="48" y="97" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#9da7b3">HTML 5.5%</text>
+        <g transform="translate(290 86) scale(0.875)"><path d="M2 1.5l1.1 11.7L8 14.7l4.9-1.5L14 1.5H2z" fill="#1572B6"/><path d="M8 2.6v11l3.9-1.2.9-9.8H8z" fill="#33A9DC"/><path d="M4.5 4.2h7l-.2 1.6H6.2l.1 1.6h4.8l-.4 4.3L8 12.6l-2.7-.9-.2-2h1.6l.1.9 1.2.4 1.2-.4.2-1.7H4.8l-.1-1.5h4.6l.1-1.6H4.6L4.5 4.2z" fill="#fff"/></g>
+        <text x="310" y="97" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#9da7b3">CSS 3.9%</text>
+        <g transform="translate(552 86) scale(0.875)"><polygon points="8,1 14.2,4.5 14.2,11.5 8,15 1.8,11.5 1.8,4.5" fill="#659AD2"/><path d="M10.4 6.2a2.7 2.7 0 1 0 0 3.6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></g>
+        <text x="572" y="97" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#9da7b3">C 2.8%</text>
+        <g transform="translate(28 110) scale(0.875)"><rect width="16" height="16" rx="3.5" fill="#334155"/><text x="8" y="10.6" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="6.4" font-weight="800" fill="#ffffff">SM</text></g>
+        <text x="48" y="121" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#9da7b3">SmPL 0.3%</text>
+        <g transform="translate(290 110) scale(0.875)"><polygon points="8,1.5 14.2,13.5 1.8,13.5" fill="#1D4ED8"/><polygon points="8,1.5 8,9.5 1.8,13.5" fill="#3B82F6"/><polygon points="8,9.5 14.2,13.5 6.4,13.5" fill="#EF4444"/></g>
+        <text x="310" y="121" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#9da7b3">CMake 0.1%</text>
+  
+      <rect x="28" y="140" width="78" height="26" rx="6" fill="#0b0f17" stroke="#252c38"/>
+      <g transform="translate(36 146) scale(0.875)"><path d="M2 2h12L8 8l6 6H2V2z" fill="#7F52FF"/><path d="M2 2h6.2L2 8.2V2z" fill="#C711E1"/><path d="M2 8.2L8.2 2H14L2 14V8.2z" fill="#E44857" opacity="0.65"/></g>
+      <text x="55" y="157" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#f0f6fc">Kotlin</text>
+      <rect x="114" y="140" width="72" height="26" rx="6" fill="#0b0f17" stroke="#252c38"/>
+      <g transform="translate(122 146) scale(0.875)"><rect x="1" y="2" width="14" height="12" rx="2.5" fill="#1e2920" stroke="#4EAA25" stroke-width="1.2"/><path d="M4.2 5.8l2.5 2.2-2.5 2.2M7.8 10.2h3.8" fill="none" stroke="#86efac" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <text x="141" y="157" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#f0f6fc">Shell</text>
+      <rect x="194" y="140" width="106" height="26" rx="6" fill="#0b0f17" stroke="#252c38"/>
+      <g transform="translate(202 146) scale(0.875)"><rect width="16" height="16" rx="3" fill="#F7DF1E"/><path d="M7 7.1v4.9c0 1.4-.8 2.2-2.1 2.2-.8 0-1.4-.3-1.8-.8l1-.9c.3.4.5.6.9.6.5 0 .7-.2.7-.9V7.1H7zm1.9 4.5c.5.4 1.2.7 1.9.7.7 0 1.1-.3 1.1-.7 0-.4-.3-.6-1.2-1-1.2-.4-2-.9-2-2.1 0-1.2 1-2.1 2.5-2.1.8 0 1.5.2 2 .5l-.4 1.2c-.4-.3-1-.5-1.6-.5s-.9.3-.9.6c0 .4.3.6 1.3 1 1.3.4 2 .9 2 2.1 0 1.3-1 2.2-2.6 2.2-.9 0-1.8-.3-2.4-.7l.3-1.2z" fill="#0f172a"/></g>
+      <text x="221" y="157" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#f0f6fc">JavaScript</text>
+      <rect x="308" y="140" width="70" height="26" rx="6" fill="#0b0f17" stroke="#252c38"/>
+      <g transform="translate(316 146) scale(0.875)"><path d="M2 1.5l1.1 11.7L8 14.7l4.9-1.5L14 1.5H2z" fill="#E34F26"/><path d="M8 2.6v11l3.9-1.2.9-9.8H8z" fill="#EF652A"/><path d="M4.5 4.2h7l-.2 1.6H6.1l.2 1.7h4.8l-.4 4.2L8 12.6l-2.7-.9-.2-2h1.6l.1.9 1.2.4 1.2-.4.2-1.6H4.9l-.4-4.8z" fill="#fff"/></g>
+      <text x="335" y="157" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#f0f6fc">HTML</text>
+      <rect x="386" y="140" width="70" height="26" rx="6" fill="#0b0f17" stroke="#252c38"/>
+      <g transform="translate(394 146) scale(0.875)"><path d="M2 1.5l1.1 11.7L8 14.7l4.9-1.5L14 1.5H2z" fill="#1572B6"/><path d="M8 2.6v11l3.9-1.2.9-9.8H8z" fill="#33A9DC"/><path d="M4.5 4.2h7l-.2 1.6H6.2l.1 1.6h4.8l-.4 4.3L8 12.6l-2.7-.9-.2-2h1.6l.1.9 1.2.4 1.2-.4.2-1.7H4.8l-.1-1.5h4.6l.1-1.6H4.6L4.5 4.2z" fill="#fff"/></g>
+      <text x="413" y="157" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#f0f6fc">CSS</text>
+      <rect x="464" y="140" width="70" height="26" rx="6" fill="#0b0f17" stroke="#252c38"/>
+      <g transform="translate(472 146) scale(0.875)"><polygon points="8,1 14.2,4.5 14.2,11.5 8,15 1.8,11.5 1.8,4.5" fill="#659AD2"/><path d="M10.4 6.2a2.7 2.7 0 1 0 0 3.6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></g>
+      <text x="491" y="157" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#f0f6fc">C</text>
+      <rect x="542" y="140" width="70" height="26" rx="6" fill="#0b0f17" stroke="#252c38"/>
+      <g transform="translate(550 146) scale(0.875)"><rect width="16" height="16" rx="3.5" fill="#334155"/><text x="8" y="10.6" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="6.4" font-weight="800" fill="#ffffff">SM</text></g>
+      <text x="569" y="157" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#f0f6fc">SmPL</text>
+      <rect x="620" y="140" width="72" height="26" rx="6" fill="#0b0f17" stroke="#252c38"/>
+      <g transform="translate(628 146) scale(0.875)"><polygon points="8,1.5 14.2,13.5 1.8,13.5" fill="#1D4ED8"/><polygon points="8,1.5 8,9.5 1.8,13.5" fill="#3B82F6"/><polygon points="8,9.5 14.2,13.5 6.4,13.5" fill="#EF4444"/></g>
+      <text x="647" y="157" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#f0f6fc">CMake</text>
+  <text x="28" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#7d8590">FOCUS: <tspan fill="#9da7b3">Mobile Application · AI / Machine Learning</tspan></text>
+</svg>

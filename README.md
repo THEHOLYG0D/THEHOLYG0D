@@ -1,48 +1,43 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=THEHOLYG0D&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Android%20%E2%80%A2%20LSPosed%20%E2%80%A2%20Automation%20%E2%80%A2%20AI%20Tooling&descAlignY=60&descSize=16" width="100%" />
-</div>
+![Pixel Studio developer room for THEHOLYG0D](./pixel-studio/room.svg)
 
-<p align="center">
-  Building lightweight, zero-bloat Android utilities, LSPosed modules, and developer automation tools under <code>com.cdik.*</code>.
-</p>
+Pixel Studio window reflects Navi Mumbai weather live; the monitor streams latest commits and shelves hold Kotlin, Shell, JavaScript, HTML.
 
----
-
-### Featured Projects
+[GitHub](https://github.com/THEHOLYG0D)
 
 <table>
   <tr>
-    <td width="50%">
-      <a href="https://github.com/THEHOLYG0D/ApkSweep"><strong>ApkSweep</strong></a><br/>
-      Zero-background Android APK auto-deleter powered by LSPosed &amp; Root. Cleans leftover <code>.apk</code> files right after install/update with SHA-256 verification.
-      <br/><br/>
-      <code>Kotlin</code> <code>Jetpack Compose</code> <code>Material 3</code> <code>LSPosed</code>
+    <td width="80%" valign="middle">
+      <a href="https://github.com/THEHOLYG0D"><img src="./pixel-studio/about.svg" alt="About THEHOLYG0D" /></a>
     </td>
-    <td width="50%">
-      <a href="https://github.com/THEHOLYG0D/ClaudeAutoOK"><strong>ClaudeAutoOK</strong></a><br/>
-      Lightweight automation utility for streamlining repetitive confirmation prompts.
-      <br/><br/>
-      <code>Automation</code> <code>Developer Tooling</code>
+    <td width="20%" align="center" valign="middle">
+      <a href="https://github.com/THEHOLYG0D"><img src="https://avatars.githubusercontent.com/u/13658447?v=4&amp;s=200" width="112" height="112" alt="THEHOLYG0D GitHub avatar" /></a>
     </td>
   </tr>
 </table>
 
----
+![GitHub statistics for THEHOLYG0D](./pixel-studio/stats.svg)
 
-### Tech Stack
+![Tech stack and languages for THEHOLYG0D](./pixel-studio/stack.svg)
+
+## > PROJECTS
+
+
 
 <p>
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/LSPosed%20%2F%20Xposed-009688?style=flat-square" alt="LSPosed" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
+  <a href="https://github.com/THEHOLYG0D/ClaudeAutoOK"><img src="./pixel-studio/project-1.svg" width="48.5%" alt="ClaudeAutoOK" /></a>
+  <a href="https://github.com/THEHOLYG0D/Barrier-on-Android"><img src="./pixel-studio/project-2.svg" width="48.5%" alt="Barrier-on-Android" /></a>
 </p>
 
----
+<p>
+  <a href="https://github.com/THEHOLYG0D/ApkSweep"><img src="./pixel-studio/project-3.svg" width="48.5%" alt="ApkSweep" /></a>
+  <a href="https://github.com/THEHOLYG0D/NonGKI_Kernel_Build_2nd_Claude"><img src="./pixel-studio/project-4.svg" width="48.5%" alt="NonGKI_Kernel_Build_2nd_Claude" /></a>
+</p>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=THEHOLYG0D&show_icons=true&theme=tokyonight&hide_border=true" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=THEHOLYG0D&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Top Languages" />
-</div>
+![GitHub activity for THEHOLYG0D](./pixel-studio/activity.svg)
+
+## > FOCUS
+
+- 2 public original repositories suggest activity in Mobile Application.
+- 1 public original repository suggests activity in AI / Machine Learning.
+
+Pixel Studio · generated with GitFolio README Studio
