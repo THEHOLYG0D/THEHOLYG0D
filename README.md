@@ -14,21 +14,9 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/THEHOLYG0D/ClaudeAutoOK"><img src="https://raw.githubusercontent.com/THEHOLYG0D/ClaudeAutoOK/main/icons/icon128.png" width="24" height="24" align="absmiddle" alt="ClaudeAutoOK icon" /> <strong>ClaudeAutoOK</strong></a><br/>
-      <sub><code>Automation</code> · <code>Extension</code></sub><br/><br/>
-      Lightweight automation utility for streamlining repetitive confirmation prompts.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/THEHOLYG0D/Barrier-on-Android"><img src="https://raw.githubusercontent.com/THEHOLYG0D/Barrier-on-Android/main/docs/icon.png" width="24" height="24" align="absmiddle" alt="Barrier-on-Android icon" /> <strong>Barrier-on-Android</strong></a><br/>
-      <sub><code>Kotlin</code> · <code>Android</code></sub><br/><br/>
-      Barrier / Input Leap client for Android.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/THEHOLYG0D/ApkSweep"><img src="https://raw.githubusercontent.com/THEHOLYG0D/ApkSweep/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png" width="24" height="24" align="absmiddle" alt="ApkSweep icon" /> <strong>ApkSweep</strong></a><br/>
-      <sub><code>Kotlin</code> · <code>LSPosed</code> · <code>Root</code></sub><br/><br/>
+    <td width="50%">
+      <a href="https://github.com/THEHOLYG0D/ApkSweep"><img src="https://raw.githubusercontent.com/THEHOLYG0D/ApkSweep/main/docs/icon.jpg" width="22" align="absmiddle" style="border-radius: 6px;" /> <strong>ApkSweep</strong></a><br/>
+      <sub><code>v1.0.0</code> • <code>com.cdik.apksweep</code></sub><br/><br/>
       Zero-background Android APK auto-deleter powered by LSPosed &amp; Root. Cleans leftover <code>.apk</code> files right after install/update with SHA-256 verification.
     </td>
     <td width="50%" valign="top">
